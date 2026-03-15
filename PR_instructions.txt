@@ -1,0 +1,18 @@
+PR / ZIP contents and quick notes
+- README.md (detailed) — contiene la sección 'About me' EXACTA (no modificada).
+- README_compact.md (compacta)
+- badges.md — markdown listo para pegar con badges que apuntan a ./assets/readme/*.svg
+- /assets/readme/ — SVG badges + PNG icons en 32/64/128 px (nombres: <tech>_badge.svg, <tech>_icon_32.png, ...)
+- screenshots/readme_preview_dark.png
+- screenshots/readme_preview_light.png
+
+Cómo actualizar badges:
+- Si quieres usar shields.io o CDN, reemplaza las rutas en badges.md por URLs directas.
+- Si regeneras SVG, mantener el mismo nombre de archivo en ./assets/readme/ para que el README los use sin cambios.
+- Sustituir <YOUR_GITHUB_USERNAME> en la sección de estadísticas con tu usuario real.
+
+Checklist (verificado):
+- About me EXACTO: yes
+- Badges generados: yes (SVG + PNG 32/64/128)
+- Screenshots: yes (dark & light)
+- README detailed & compact: yes
